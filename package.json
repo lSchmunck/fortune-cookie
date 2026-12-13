@@ -1,0 +1,9 @@
+{
+  "name": "assignment-8-fortune-cookie",
+  "version": "1.0.0",
+  "description": "Custom module that returns a random fortune cookie message.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
